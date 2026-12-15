@@ -1,0 +1,12 @@
+class Dfg {
+    public static void main(String[] args) {
+        int[] scores = {80, 90, 85};
+
+        try {
+            System.out.println(scores[5]);
+        }
+        catch (ArrayIndexOutOfBoundsException e) {
+            System.out.println("Index out of range");
+        }
+    }
+}
